@@ -1,9 +1,5 @@
 import { produits as produitsInitiaux } from "./data.js";
 
-// =====================================================
-// 1. DONNÉES ET LOCALSTORAGE
-// =====================================================
-
 // Au démarrage : récupérer les produits sauvegardés, sinon ceux de data.js
 function charger() {
   const texte = localStorage.getItem("gestishop_produits");
